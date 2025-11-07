@@ -1,0 +1,11 @@
+H:\visual\Zombie shooter\Zombie shooter\bin\Debug\Zombie shooter.exe.config
+H:\visual\Zombie shooter\Zombie shooter\bin\Debug\Zombie shooter.exe
+H:\visual\Zombie shooter\Zombie shooter\bin\Debug\Zombie shooter.pdb
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.csproj.AssemblyReference.cache
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie_shooter.frmZombieShooter.resources
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie_shooter.Properties.Resources.resources
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.csproj.GenerateResource.cache
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.csproj.CoreCompileInputs.cache
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.exe
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.pdb
+H:\visual\Zombie shooter\Zombie shooter\obj\Debug\Zombie shooter.exe.config
